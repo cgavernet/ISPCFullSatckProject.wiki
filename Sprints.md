@@ -1,46 +1,46 @@
-# Sprints
+# SPRINTS
 
 ## SPRINT 0
-Fecha Inicio = 17/09/2022
-Fecha de Fin = 03/10/2022
+**Fecha Inicio**: 17/09/2022 -
+**Fecha de Fin**: 03/10/2022
 
-### Objetivos
+### OBJETIVOS
 * Definir requerimientos que dejarán reflejados en el IEEE830
 * Plantear Historias de Usuarios y Tareas dependientes de las US para incorporarlas en el repositorio remoto GitHub (Issues y Milestones)
 * Definir tareas dentro de las Historias de Usuarios
 
-### Tareas
+### TAREAS
 * Registrar la Especificación de Requerimientos mediante la documentación IEEE830 (subirlo en una carpeta de GitHub en la rama main)
 * Crear un Project estilo Kanban con incorporación de Historias de Usuarios, tareas e incidencias
 * Idea de mapa del Sitio
 * Llevar registro de meetings y toda la información necesaria dentro de esta Wiki.
 
 ## SPRINT 1
-Fecha Inicio = 03/10/2022
-Fecha de Fin = 17/10/2022
+**Fecha Inicio**: 03/10/2022 -
+**Fecha de Fin**: 17/10/2022
 
-### Objetivos
+### OBJETIVOS
 * Lograr una estructura HTML y semántica
 * Navegabilidad y links funcionales
 * Aplicación de estilos CSS y Bootstrap
 * Funcionalidad con JavaScript
 
-### Tareas
+### TAREAS
 * 
 * 
 * 
 * 
 
 ## SPRINT 2
-Fecha Inicio = 17/10/2022
-Fecha de Fin = 14/11/2022
+**Fecha Inicio**: 17/10/2022 -
+**Fecha de Fin**: 14/11/2022
 
-### Objetivos
+### OBJETIVOS
 * Sitio institucional funcional en WordPress en un Hosting remoto
 * Frontend de aplicación en una subcarpeta (subdominio)
 * Avances con la Base de Datos
 
-### Tareas
+### TAREAS
 * 
 * 
 * 
