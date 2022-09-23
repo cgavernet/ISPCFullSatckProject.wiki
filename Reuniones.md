@@ -1,4 +1,3 @@
-# Reuniones
 Aquí se dejará asentado las reuniones tomadas como equipo 
 
 ## Sprint Planning 0 
