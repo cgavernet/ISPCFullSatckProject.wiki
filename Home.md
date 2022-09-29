@@ -17,5 +17,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque augue urna, viv
 
 ## Nuestro Producto 
 ### AnalizAr
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque augue urna, viverra vitae est eu, rhoncus tincidunt nisl. Quisque sed urna at quam maximus luctus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Aliquam erat volutpat. Sed est ligula, malesuada sed ornare non, porttitor eget urna. Sed fringilla volutpat sollicitudin. Nunc et ipsum sed libero dictum auctor ac nec lacus. Sed ac lorem varius risus convallis sodales ut id ligula. Sed tincidunt arcu. \
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque augue urna, viverra vitae est eu, rhoncus tincidunt nisl. Quisque sed urna at quam maximus luctus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Aliquam erat volutpat. Sed est ligula, malesuada sed ornare non, porttitor eget urna. Sed fringilla volutpat sollicitudin. Nunc et ipsum sed libero dictum auctor ac nec lacus. Sed ac lorem varius risus convallis sodales ut id ligula. Sed tincidunt arcu.
+Sistema para analizar el consumo eléctrico domiciliario o de locales comerciales, permitiéndole conocer al usuario de forma fácil y gráfica los consumos que se generan durante el día.
