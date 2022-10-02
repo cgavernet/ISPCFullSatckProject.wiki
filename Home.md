@@ -7,15 +7,15 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque augue urna, viv
 
 ## SCRUM Team
 - Product Owner: profesor ISPC
-- Scrum Master: Carlos
+- Scrum Master: Carlos Gavernet
 - Dev Team:
-  - Julia
-  - Daniel  
-  - Francisco
-  - Noemí
-  - Samuel
-  - Milagros   
-  - Diego 
+  - Julia Martins
+  - Daniel Pozzo
+  - Francisco Giachero
+  - Noemí Zalazar
+  - Samuel Gatica
+  - Milagros Wolowiez
+  - Diego Ponce de Leon
 
 ## Nuestro Producto 
 ### AnalizAr
