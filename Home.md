@@ -1,4 +1,4 @@
-# Nombre de Equipo
+# Dev Full Solutions
 
 ## Sobre Nosotros
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque augue urna, viverra vitae est eu, rhoncus tincidunt nisl. Quisque sed urna at quam maximus luctus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Aliquam erat volutpat. Sed est ligula, malesuada sed ornare non, porttitor eget urna. Sed fringilla volutpat sollicitudin. Nunc et ipsum sed libero dictum auctor ac nec lacus. Sed ac lorem varius risus convallis sodales ut id ligula. Sed tincidunt arcu.
@@ -7,10 +7,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque augue urna, viv
 
 ## SCRUM Team
 - Product Owner: profesor ISPC
-- Scrum Master: Carlos Gavernet
+- Scrum Master: Carlos Alberto Gavernet
 - Dev Team:
-  - Julia Martins
-  - Daniel Pozzo
+  - María Julia Martins
+  - Carlos Daniel Pozzo
   - Francisco Giachero
   - Noemí Zalazar
   - Samuel Gatica
