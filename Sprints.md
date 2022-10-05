@@ -37,12 +37,12 @@
 **Fecha de Fin**: 14/11/2022
 
 ### OBJETIVOS
-* Funcionalidad con JavaScript
-* Sitio institucional funcional en WordPress en un Hosting remoto
-* Frontend de aplicación en una subcarpeta (subdominio) y opcional linkeado al repositorio de GitHub/ GitHub Actions.
-* Script de la BD en MySQL
-* Consultas : Insert - Select - Update - JOIN
-* Modelo de Caso de Uso de cada modularización.(mínimo 1 CRUD y listado de movimientos/historial, por ejemplo)
+* Sitio institucional funcional en WordPress en un Hosting remoto (WORDPRESS)
+* Funcionalidad con JavaScript (FRONTEND)
+* Frontend de aplicación en una subcarpeta (subdominio) y opcional linkeado al repositorio de GitHub/ GitHub Actions. (FRONTEND)
+* Script de la BD en MySQL (BACKEND)
+* Consultas : Insert - Select - Update - JOIN (BACKEND)
+* Modelo de Caso de Uso de cada modularización.(mínimo 1 CRUD y listado de movimientos/historial, por ejemplo) (BACKEND)
 
 ### TAREAS
 * 
