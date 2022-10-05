@@ -20,10 +20,11 @@
 **Fecha de Fin**: 17/10/2022
 
 ### OBJETIVOS
-* Lograr una estructura HTML y semántica
-* Navegabilidad y links funcionales
-* Aplicación de estilos CSS y Bootstrap
-* Funcionalidad con JavaScript
+* Lograr una estructura HTML semántica (FRONTEND)
+* Navegabilidad y links funcionales, responsive (FRONTEND)
+* Aplicación de estilos CSS y Bootstrap (FRONTEND)
+* Modelado de DB. DER, Modelo Relacional (BACKEND)
+* Abstracción y Modularización en MVC (BACKEND)
 
 ### TAREAS
 * 
@@ -36,9 +37,12 @@
 **Fecha de Fin**: 14/11/2022
 
 ### OBJETIVOS
+* Funcionalidad con JavaScript
 * Sitio institucional funcional en WordPress en un Hosting remoto
-* Frontend de aplicación en una subcarpeta (subdominio)
-* Avances con la Base de Datos
+* Frontend de aplicación en una subcarpeta (subdominio) y opcional linkeado al repositorio de GitHub/ GitHub Actions.
+* Script de la BD en MySQL
+* Consultas : Insert - Select - Update - JOIN
+* Modelo de Caso de Uso de cada modularización.(mínimo 1 CRUD y listado de movimientos/historial, por ejemplo)
 
 ### TAREAS
 * 
