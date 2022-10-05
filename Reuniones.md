@@ -18,5 +18,38 @@ Aquí se dejará asentado las reuniones tomadas como equipo
 - Aspectos referidos a Frontend y Base de Datos
 
 ***
+## Sprint Daily 1 - Sprint 0 
+### REGISTRO
+**Fecha**:  24/09/2022 -
+**Horario**:  16:00hs -
+**Duración**:  0:25hs \
 
+### TEMAS DESARROLLADOS
+- Definición de sintaxis para las Historias de Usuarios
+- Reorganización en Trello
+- Definición de paleta de colores y fuente para aplicación
 
+***
+## Sprint Daily 2 - Sprint 0 
+### REGISTRO
+**Fecha**:  29/09/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:25hs \
+
+### TEMAS DESARROLLADOS
+- Definición de sintaxis para las Historias de Usuarios
+- Reorganización en Trello
+- Definición de paleta de colores y fuente para aplicación
+
+***
+## Sprint Daily 3 - Sprint 0 
+### REGISTRO
+**Fecha**:  03/10/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:25hs \
+
+### TEMAS DESARROLLADOS
+- Establecemos como prioridad completar el documento IEEE 830
+- Definición de mapa de sitio para aplicación
+
+***
