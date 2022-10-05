@@ -22,7 +22,7 @@ Aquí se dejará asentado las reuniones tomadas como equipo
 ### REGISTRO
 **Fecha**:  24/09/2022 -
 **Horario**:  16:00hs -
-**Duración**:  0:25hs \
+**Duración**:  0:25hs 
 
 ### TEMAS DESARROLLADOS
 - Definición de sintaxis para las Historias de Usuarios
@@ -34,7 +34,7 @@ Aquí se dejará asentado las reuniones tomadas como equipo
 ### REGISTRO
 **Fecha**:  29/09/2022 -
 **Horario**:  23:00hs -
-**Duración**:  0:25hs \
+**Duración**:  0:25hs 
 
 ### TEMAS DESARROLLADOS
 - Definición de sintaxis para las Historias de Usuarios
@@ -46,7 +46,7 @@ Aquí se dejará asentado las reuniones tomadas como equipo
 ### REGISTRO
 **Fecha**:  03/10/2022 -
 **Horario**:  23:00hs -
-**Duración**:  0:25hs \
+**Duración**:  0:25hs 
 
 ### TEMAS DESARROLLADOS
 - Establecemos como prioridad completar el documento IEEE 830
