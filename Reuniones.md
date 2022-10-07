@@ -11,9 +11,7 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 ### REGISTRO
 **Fecha**:  22/09/2022 -
 **Horario**:  22:00hs -
-**Duración**:  1:45hs \
-\
-![Foto 1 - reunion sprint planning 0](https://user-images.githubusercontent.com/76000373/191888300-f60b1112-fe51-45f0-8c12-f648831d5081.jpg)
+**Duración**:  1:45hs
 
 ### TEMAS DESARROLLADOS
 - Organización de forma de trabajo
@@ -26,9 +24,9 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 ***
 ## Sprint Daily 1 - Sprint 0 
 ### REGISTRO
-**Fecha**:  24/09/2022 -
-**Horario**:  16:00hs -
-**Duración**:  0:25hs 
+**Fecha**:  26/09/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
 
 ### TEMAS DESARROLLADOS
 - Definición de sintaxis para las Historias de Usuarios
@@ -38,9 +36,9 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 ***
 ## Sprint Daily 2 - Sprint 0 
 ### REGISTRO
-**Fecha**:  29/09/2022 -
+**Fecha**:  28/09/2022 -
 **Horario**:  23:00hs -
-**Duración**:  0:25hs 
+**Duración**:  0:15hs 
 
 ### TEMAS DESARROLLADOS
 - Definición de sintaxis para las Historias de Usuarios
@@ -50,12 +48,32 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 ***
 ## Sprint Daily 3 - Sprint 0 
 ### REGISTRO
-**Fecha**:  03/10/2022 -
+**Fecha**:  30/09/2022 -
 **Horario**:  23:00hs -
-**Duración**:  0:25hs 
+**Duración**:  0:15hs 
 
 ### TEMAS DESARROLLADOS
 - Establecemos como prioridad completar el documento IEEE 830
 - Definición de mapa de sitio para aplicación
+
+***
+## Sprint Review 0 
+### REGISTRO
+**Fecha**:  03/10/2022 -
+**Horario**:  22:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- 
+
+***
+## Sprint Retrospective 0 
+### REGISTRO
+**Fecha**:  03/10/2022 -
+**Horario**:  23:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- 
 
 ***
