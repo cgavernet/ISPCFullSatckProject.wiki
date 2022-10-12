@@ -14,7 +14,7 @@ Nuestras oficinas están en Córdoba, pero con la internet… estamos en todo el
 
 ## SCRUM Team
 - Product Owner: profesor ISPC
-- Scrum Master: Carlos Alberto Gavernet
+- Scrum Master: Carlos Antonio Gavernet
 - Dev Team:
   - María Julia Martins
   - Carlos Daniel Pozzo
