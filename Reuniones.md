@@ -95,9 +95,10 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 ### Inicio formal del proyecto
 - Se dio inicio al proyecto AnalizAr para lograr desarrollar un analizador de consumo eléctrico de uso domiciliario y comercial. El cual fue solicitado por la empresa Save Energy.
 
-### Definición de los roles del proyecto
+
+ ### Definición de los roles del proyecto
 - Scrum Master: Gavernet, Carlos Antonio
-- PO: Córsico Ivana
+- PO: Córsico, Ivana
 - Equipo de desarrollo: 
   Gatica, Samuel. 
   Giachero, Francisco. 
@@ -106,6 +107,7 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
   Pozzo, Carlos Daniel. 
   Wolowiez, Milagros. 
   Zalazar, Noemí.
+  
 
 
 ### Definir tecnología herramientas y lenguaje de programación a utilizar
@@ -128,6 +130,9 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 
 ### Revisión de los criterios de aceptación para cada US
 - Se debatieron y acordaron los criterios de aceptación para las US a trabajar.
+ 
+
+***
 
 
 
