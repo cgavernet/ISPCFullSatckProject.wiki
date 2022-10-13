@@ -77,3 +77,65 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 - 
 
 ***
+
+## Sprint Planning 1 
+### REGISTRO
+**Fecha**:  04/10/2022 -
+**Horario**:  18:00hs -
+**Duración**:  1:45hs
+
+### TEMAS DESARROLLADOS
+- Inicio formal del proyecto
+- Definición de los roles definitivos de los miembros del equipo
+- Definir tecnología herramientas y lenguaje de programación a utilizar
+- Definir el Sprint Backlog
+- Distribución de las US a trabajar
+- Revisión de los criterios de aceptación para cada US
+
+### Inicio formal del proyecto
+- Se dio inicio al proyecto AnalizAr para lograr desarrollar un analizador de consumo eléctrico de uso domiciliario y comercial. El cual fue solicitado por la empresa Save Energy.
+
+### Definición de los roles del proyecto
+- Scrum Master: Gavernet, Carlos Antonio
+- PO: Córsico Ivana
+- Equipo de desarrollo: 
+  Gatica, Samuel. 
+  Giachero, Francisco. 
+  Martins, María Julia. 
+  Ponce de León, Diego Alejandro. 
+  Pozzo, Carlos Daniel. 
+  Wolowiez, Milagros. 
+  Zalazar, Noemí.
+
+
+### Definir tecnología herramientas y lenguaje de programación a utilizar
+- Frontend:
+- Estructura HTML, semántica y estilos CSS
+- Navegabilidad - Links funcionales. Responsive
+- Bootstrap
+- Backend:
+- Modelado de DB. DER, Modelo Relacional
+- Abstracción y Modularización en MVC
+
+
+### Definir el Sprint Backlog
+- Se generó el Sprint Backlog, priorizando las US que aportan más valor al producto.
+
+
+### Distribución de las US a trabajar
+- Se distribuyeron las US entre los integrantes del equipo, acorde a los tiempos de realización de los diversos ítems y las tecnologías a utilizar.
+
+
+### Revisión de los criterios de aceptación para cada US
+- Se debatieron y acordaron los criterios de aceptación para las US a trabajar.
+
+
+
+
+
+
+
+
+
+
+***
