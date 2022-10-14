@@ -13,16 +13,16 @@ Nuestras oficinas están en Córdoba, pero con la internet… estamos en todo el
 * Espacio de trabajo en Trello: [Link](https://trello.com/b/m9VYFzyg/analizar)
 
 ## SCRUM Team
-- Product Owner: profesor ISPC
+- Product Owner: Profesor ISPC
 - Scrum Master: Carlos Antonio Gavernet
 - Dev Team:
+  - Samuel Gatica
+  - Francisco Giachero
   - María Julia Martins
   - Carlos Daniel Pozzo
-  - Francisco Giachero
-  - Noemí Zalazar
-  - Samuel Gatica
+  - Diego Alejandro Ponce de Leon
   - Milagros Wolowiez
-  - Diego Ponce de Leon
+  - Noemí Zalazar
 
 ## Nuestro Producto 
 ### AnalizAr
