@@ -112,12 +112,12 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 
 ### Definir tecnología herramientas y lenguaje de programación a utilizar
 - Frontend:
-- Estructura HTML, semántica y estilos CSS
-- Navegabilidad - Links funcionales. Responsive
-- Bootstrap
+  - Estructura HTML, semántica y estilos CSS
+  - Navegabilidad - Links funcionales. Responsive
+  - Bootstrap
 - Backend:
-- Modelado de DB. DER, Modelo Relacional
-- Abstracción y Modularización en MVC
+  - Modelado de DB. DER, Modelo Relacional
+  - Abstracción y Modularización en MVC
 
 
 ### Definir el Sprint Backlog
