@@ -20,17 +20,31 @@
 **Fecha de Fin**: 17/10/2022
 
 ### OBJETIVOS
-* Lograr una estructura HTML semántica (FRONTEND)
-* Navegabilidad y links funcionales, responsive (FRONTEND)
-* Aplicación de estilos CSS y Bootstrap (FRONTEND)
-* Modelado de DB. DER, Modelo Relacional (BACKEND)
-* Abstracción y Modularización en MVC (BACKEND)
+* Frontend:
+  * Producción de una web del PROYECTO aprobado (mínimo 3 páginas, ej index.html, registro.html, login.html) con estructura HTML, semántica y estilos CSS. (No es plantilla mockup, ni imagen)
+  * Validar Navegabilidad - Links funcionales. Responsive
+  * Aplicar BOOTSTRAP
+* Backend:
+  * Modelado de DB. DER, Modelo Relacional. Script para crear la Base de Datos.
+  * Abstracción y Modularización en MVC.
+  * Crear el Diagrama de Clases (modelo de objetos)
+  * Construcción de las clases en Python
 
 ### TAREAS
-* 
-* 
-* 
-* 
+* Frontend:
+  * Crear una estructura de carpetas de la web de manera prolija/ordenada y respetando reglas de nomenclatura en nombres de archivos y carpetas
+  * Crear la estructura semántica en todas las páginas web de la aplicación web (etiquetas semánticas)
+  * Navegación funcional de la web
+  * Agregar estilos CSS
+  * Hacer la Web responsive
+  * Agregar Bootstrap
+* Backend: 
+  * Diseñar el modelo de datos conceptual (DER)
+  * Diseñar el modelo de datos lógico (Modelo Relacional) a partir del DER: (en 3ra forma normal)
+  * Crear el script de la base de datos a partir del Modelo relacional
+  * Diseñar el diagrama de clases
+  * Crear clases con Python a partir del diseño de clases
+  * Esquematizar mínimo un modelo MVC
 
 ## SPRINT 2
 **Fecha Inicio**: 17/10/2022 -
@@ -38,11 +52,14 @@
 
 ### OBJETIVOS
 * Sitio institucional funcional en WordPress en un Hosting remoto (WORDPRESS)
-* Funcionalidad con JavaScript (FRONTEND)
-* Frontend de aplicación en una subcarpeta (subdominio) y opcional linkeado al repositorio de GitHub/ GitHub Actions. (FRONTEND)
-* Script de la BD en MySQL (BACKEND)
-* Consultas : Insert - Select - Update - JOIN (BACKEND)
-* Modelo de Caso de Uso de cada modularización.(mínimo 1 CRUD y listado de movimientos/historial, por ejemplo) (BACKEND)
+* Frontend:
+  * Funcionalidad con JavaScript
+  * Frontend de aplicación en una subcarpeta (subdominio) y opcional linkeado al repositorio de GitHub/ GitHub Actions
+* Backend:
+  * Script de la BD en MySQL (BACKEND)
+  * Consultas : Insert - Select - Update - JOIN (BACKEND)
+  * Modelo de Caso de Uso de cada modularización.(mínimo 1 CRUD y listado de movimientos/historial, por ejemplo) (BACKEND)
+* Entregable en GitHub para valorar rama main con 3 carpetas: front, Back y documentación
 
 ### TAREAS
 * 
