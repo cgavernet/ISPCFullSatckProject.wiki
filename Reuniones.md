@@ -133,14 +133,43 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
  
 
 ***
+## Sprint Daily 1 - Sprint 1 
+### REGISTRO
+**Fecha**:  07/10/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
 
+### TEMAS DESARROLLADOS
+- Creación de archivos base a partir de los cuales se comenzaron a desarrollar las diferentes vistas
+- Definición de tamaños de dispositivos para planificar diseños responsive
+- Creación de DER y su respectivo modelo lógico (Modelo Relacional)
 
+***
+## Sprint Daily 2 - Sprint 1 
+### REGISTRO
+**Fecha**:  12/10/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
 
+### TEMAS DESARROLLADOS
+- Creación de vistas
+- Creación de menú de aplicación en archivo base
+- Creación de Diagrama de Clases
 
+***
+## Sprint Daily 3 - Sprint 1 
+### REGISTRO
+**Fecha**:  14/10/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
 
-
-
-
-
+### TEMAS DESARROLLADOS
+- Arreglo de bugs visuales en el menú
+- Testing previsualizado de cada vista
+- Revisión de fuentes y colores en todas las pantallas
+- Unificación de estructura con links funcionales
+- Creación de script de la Base de Datos
+- Creación de clases para el trabajo de backend
+- Planificación de ítems para pulir o finalizar en próximo sprint
 
 ***
