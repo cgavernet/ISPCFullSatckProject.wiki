@@ -173,3 +173,61 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 - Planificación de ítems para pulir o finalizar en próximo sprint
 
 ***
+## Sprint Review - Sprint 1
+### REGISTRO
+**Fecha**:  16/10/2022 -
+**Horario**:  23:00hs -
+**Duración**:  2:00hs 
+
+De la ceremonia participaron todos los integrantes del equipo.
+Dado que no hay una participación en reuniones de la PO, ni de los stakeholders; se procedió a cotejar el trabajo logrado con los requerimientos analizados en el inicio del proyecto.
+Se presentaron los resultados de las US y sus respectivas tareas; indicando el alcance de las mismas (qué se terminó y qué no).
+
+### TEMAS DESARROLLADOS
+
+- Se expusieron las dificultades que se presentaron y cómo se solucionaron.
+- Se analizaron posibles ajustes en el product backlog.
+- Se consideró si era necesaria alguna adaptación en el producto.
+- Se discutió de qué manera se seguirá trabajando para mejorar de cara al próximo incremento.
+- Se definió el alcance del próximo sprint.
+
+### OBJETIVOS LOGRADOS
+
+- Se facilitó la retroalimentación de la información.
+- Se fomentó la colaboración.
+- Se favoreció la transparencia respecto al desarrollo del producto.
+
+
+***
+## Sprint Retrospective - Sprint 1 
+### REGISTRO
+**Fecha**:  17/10/2022 -
+**Horario**:  07:00hs -
+**Duración**:  2:00hs 
+
+El SM definió el escenario y le comunicó al resto del team el timebox disponible para cada instancia.
+Se dio inicio a la primera dinámica con el objetivo de generar un ambiente de comunicación abierta y colaborativo.
+Se realizó un ejercicio de preguntas rápidas en el cual cada integrante del grupo debía identificar su actividad en el sprint con el título de una película.
+
+Posteriormente, se hizo una rueda de respuestas rápidas apuntadas al estado de ánimo de ese momento. Preguntando: ¿Qué datos meteorológico define tu estado actual? (Despejado, tormentoso, nuboso, etc.).
+Se realizó un breve análisis en relación al estado de ánimo del equipo.
+
+Se seleccionaron conjuntamente los acuerdos de trabajo para cumplir durante la ceremonia. Se optó por: compañerismo, respeto, buen diálogo, equidad en la participación, comentarios constructivos, búsqueda de la mejora continua.
+Luego se utilizó un espacio digital en el que cada integrante plasmó su visión acerca de lo que estuvo bien, de lo que se puede mejorar y de lo que se debería evitar en el próximo sprint.
+
+Tras una puesta en común, como resultado se logró:
+
+- Inspeccionar el sprint 1 en cuanto a resultados, calidad, relaciones y procesos.
+- Identificar los elementos que no se manejaron de manera óptima y las posibles mejoras a poner en práctica.
+- Crear un plan para implementar dichas mejoras para optimizar el desempeño del equipo y lograr ser más productivos.
+
+
+
+
+
+
+
+
+
+
+
