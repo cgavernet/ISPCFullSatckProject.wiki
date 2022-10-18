@@ -41,9 +41,7 @@
 * Backend: 
   * Diseñar el modelo de datos conceptual (DER)
   * Diseñar el modelo de datos lógico (Modelo Relacional) a partir del DER: (en 3ra forma normal)
-  * Crear el script de la base de datos a partir del Modelo relacional
   * Diseñar el diagrama de clases
-  * Crear clases con Python a partir del diseño de clases
   * Esquematizar mínimo un modelo MVC
 
 ## SPRINT 2
@@ -62,7 +60,9 @@
 * Entregable en GitHub para valorar rama main con 3 carpetas: front, Back y documentación
 
 ### TAREAS
-* 
+* Backend:
+  * Crear el script de la base de datos a partir del Modelo relacional
+  * Crear clases con Python a partir del diseño de clases
 * 
 * 
 * 
