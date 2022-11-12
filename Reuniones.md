@@ -254,17 +254,20 @@ Existió compromiso del equipo y un acuerdo con el tiempo para completar todas l
 ***
 ## Sprint Daily 1 - Sprint 2 
 ### REGISTRO
-**Fecha**:  31/10/2022 -
+**Fecha**:  21/10/2022 -
 **Horario**:  23:00hs -
 **Duración**:  0:15hs 
 
 ### TEMAS DESARROLLADOS
 - Creación de sitio institucional en WordPress
+- Generación de usuarios
+- Distribución de tareas
+- Creación de un manual de estilo para plantear los lineamientos a seguir para lograr una coherencia en los contenidos
 
 ***
 ## Sprint Daily 2 - Sprint 2 
 ### REGISTRO
-**Fecha**:  04/11/2022 -
+**Fecha**:  28/10/2022 -
 **Horario**:  23:00hs -
 **Duración**:  0:15hs 
 
@@ -275,7 +278,7 @@ Existió compromiso del equipo y un acuerdo con el tiempo para completar todas l
 ***
 ## Sprint Daily 3 - Sprint 2 
 ### REGISTRO
-**Fecha**:  07/11/2022 -
+**Fecha**:  04/11/2022 -
 **Horario**:  23:00hs -
 **Duración**:  0:15hs 
 
@@ -287,7 +290,7 @@ Existió compromiso del equipo y un acuerdo con el tiempo para completar todas l
 ***
 ## Sprint Daily 4 - Sprint 2 
 ### REGISTRO
-**Fecha**:  10/11/2022 -
+**Fecha**:  09/11/2022 -
 **Horario**:  23:00hs -
 **Duración**:  0:15hs 
 
@@ -296,6 +299,20 @@ Existió compromiso del equipo y un acuerdo con el tiempo para completar todas l
 - Actualización de la documentación en el IEEE
 - Corrección de Diagrama de Clase
 - Corrección de navegación funcional de la web
+
+***
+
+## Sprint Daily 5 - Sprint 2 
+### REGISTRO
+**Fecha**:  11/11/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Coordinar los criterios necesarios para la realización de la Sprint Review (video).
+- Evaluar las ideas y propuestas de cada uno de los integrantes del equipo.
+- Definir las tecnologías, así como los métodos que se utilizarán en la producción del video solicitado para la presentación del producto AnalizAr.
+- Definir y comunicar mediante tablero colaborativo los lineamientos a aplicar en la producción audiovisual con el objetivo de lograr una coherencia y una cohesión en los contenidos.
 
 ***
 
