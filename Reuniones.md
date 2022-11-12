@@ -229,7 +229,7 @@ Tras una puesta en común, como resultado se logró:
 
 ### TEMAS DESARROLLADOS
 - Revisión de devolución del sprint 1
-- Definir tecnología, herramientas y lenguaje de programación a utilizar en este segundo sprint
+- Definición de tecnologías, herramientas y lenguaje de programación a utilizar en este segundo sprint
 - Selección de hosting para el sitio institucional
 
 ***
