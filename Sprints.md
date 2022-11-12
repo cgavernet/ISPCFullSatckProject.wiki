@@ -52,7 +52,7 @@
 * Sitio institucional funcional en WordPress en un Hosting remoto (WORDPRESS)
 * Frontend:
   * Funcionalidad con JavaScript
-  * Frontend de aplicación en una subcarpeta (subdominio) y opcional linkeado al repositorio de GitHub/ GitHub Actions
+  * Frontend de aplicación en una subcarpeta, subdominio o linkeado al repositorio de GitHub/ GitHub Actions
 * Backend:
   * Script de la BD en MySQL (BACKEND)
   * Consultas : Insert - Select - Update - JOIN (BACKEND)
@@ -60,9 +60,13 @@
 * Entregable en GitHub para valorar rama main con 3 carpetas: front, Back y documentación
 
 ### TAREAS
+* WordPress:
+  * Creación de Sitio Institucional
+* Frontend:
+  * Validar tipos de inputs
+  * Validar formularios
+  * Agregar interactividad a botones
 * Backend:
   * Crear el script de la base de datos a partir del Modelo relacional
   * Crear clases con Python a partir del diseño de clases
-* 
-* 
-* 
+  * Crear un CRUD
