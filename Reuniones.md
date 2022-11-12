@@ -223,14 +223,33 @@ Tras una puesta en común, como resultado se logró:
 ***
 ## Sprint Planning 2 
 ### REGISTRO
-**Fecha**:  28/10/2022 -
+**Fecha**:  18/10/2022 -
 **Horario**:  19:00hs -
 **Duración**:  2:00hs
+
+Antes de comenzar la reunión, se llevó adelante un evento en el cual se informó si se efectuarían modificaciones en el backlog del producto. 
 
 ### TEMAS DESARROLLADOS
 - Revisión de devolución del sprint 1
 - Definición de tecnologías, herramientas y lenguaje de programación a utilizar en este segundo sprint
 - Selección de hosting para el sitio institucional
+
+Dentro de la reunión, se establecieron las siguientes etapas:
+
+Objetivos (**el qué**): se definió el objetivo del sprint, seleccionando los elementos del backlog que se han elegido para trabajar. 
+
+Teniendo en cuenta que  el Product Owner, es quien presenta el conjunto de características que le gustaría ver completadas en el sprint. Se cotejó el trabajo a realizar con las actividades que quedaban pendientes para cumplimentar con las exigencias del producto AnalizAr. Y, de este modo, se definió el  sprint backlogs.
+
+El desglose de tareas (**el cómo**): el equipo determinó las tareas necesarias para implementar las características del objetivo.
+
+**Designación de actividades:** durante el sprint planning meeting, también se dejaron en  claro las asignaciones de cada miembro del equipo.
+
+**El plan de Sprint:** se coordinaron los tiempos de cada tarea, y se acordó el plan de sprint. Éste fue el resultado de un debate entre el equipo de desarrollo, priorizando la devolución recibida por la docente que ejerce el rol de Product Owner. Siempre  en función del valor y el esfuerzo necesario en cada tarea.
+
+**Conclusión y compromiso:** Una vez cerrada la reunión, cuando los miembros del equipo estuvieron en condiciones de describir el objetivo del sprint en detalle, dejando en claro la comprensión del trabajo a realizar, se comenzó a trabajar hacia ese objetivo. 
+
+Existió compromiso del equipo y un acuerdo con el tiempo para completar todas las funciones solicitadas entendiendo los esfuerzos que implicarían.
+
 
 ***
 ## Sprint Daily 1 - Sprint 2 
