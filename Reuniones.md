@@ -168,7 +168,6 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 - Testing previsualizado de cada vista
 - Revisión de fuentes y colores en todas las pantallas
 - Unificación de estructura con links funcionales
-- Creación de script de la Base de Datos
 - Creación de clases para el trabajo de backend
 - Planificación de ítems para pulir o finalizar en próximo sprint
 
@@ -221,10 +220,65 @@ Tras una puesta en común, como resultado se logró:
 - Identificar los elementos que no se manejaron de manera óptima y las posibles mejoras a poner en práctica.
 - Crear un plan para implementar dichas mejoras para optimizar el desempeño del equipo y lograr ser más productivos.
 
+***
+## Sprint Planning 2 
+### REGISTRO
+**Fecha**:  28/10/2022 -
+**Horario**:  19:00hs -
+**Duración**:  2:00hs
 
+### TEMAS DESARROLLADOS
+- Revisión de devolución del sprint 1
+- Definir tecnología, herramientas y lenguaje de programación a utilizar en este segundo sprint
+- Selección de hosting para el sitio institucional
 
+***
+## Sprint Daily 1 - Sprint 2 
+### REGISTRO
+**Fecha**:  31/10/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
 
+### TEMAS DESARROLLADOS
+- Creación de sitio institucional en WordPress
 
+***
+## Sprint Daily 2 - Sprint 2 
+### REGISTRO
+**Fecha**:  04/11/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Creación de script de la Base de Datos
+- Rediseño del modelo de datos lógico (Modelo Relacional)
+
+***
+## Sprint Daily 3 - Sprint 2 
+### REGISTRO
+**Fecha**:  07/11/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Desarrollo de Casos de Uso
+- Aplicación de Javascript en formularios y botones
+- Se mejora la responsividad del sitio web
+
+***
+## Sprint Daily 4 - Sprint 2 
+### REGISTRO
+**Fecha**:  10/11/2022 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Realización del CRUD
+- Actualización de la documentación en el IEEE
+- Corrección de Diagrama de Clase
+- Corrección de navegación funcional de la web
+
+***
 
 
 
