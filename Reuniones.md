@@ -309,10 +309,10 @@ Existió compromiso del equipo y un acuerdo con el tiempo para completar todas l
 **Duración**:  0:15hs 
 
 ### TEMAS DESARROLLADOS
-- Coordinar los criterios necesarios para la realización de la Sprint Review (video).
-- Evaluar las ideas y propuestas de cada uno de los integrantes del equipo.
-- Definir las tecnologías, así como los métodos que se utilizarán en la producción del video solicitado para la presentación del producto AnalizAr.
-- Definir y comunicar mediante tablero colaborativo los lineamientos a aplicar en la producción audiovisual con el objetivo de lograr una coherencia y una cohesión en los contenidos.
+- Coordinación de los criterios necesarios para la realización de la Sprint Review (video).
+- Evaluación las ideas y propuestas de cada uno de los integrantes del equipo.
+- Definición las tecnologías, así como los métodos que se utilizarán en la producción del video solicitado para la presentación del producto AnalizAr.
+- Definición y comunicación mediante tablero colaborativo de los lineamientos a aplicar en la producción audiovisual con el objetivo de lograr una coherencia y una cohesión en los contenidos.
 
 ***
 
