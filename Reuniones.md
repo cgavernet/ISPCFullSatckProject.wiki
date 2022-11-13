@@ -223,7 +223,7 @@ Tras una puesta en común, como resultado se logró:
 ***
 ## Sprint Planning 2 
 ### REGISTRO
-**Fecha**:  18/10/2022 -
+**Fecha**:  27/10/2022 -
 **Horario**:  19:00hs -
 **Duración**:  2:00hs
 
@@ -254,7 +254,7 @@ Existió compromiso del equipo y un acuerdo con el tiempo para completar todas l
 ***
 ## Sprint Daily 1 - Sprint 2 
 ### REGISTRO
-**Fecha**:  21/10/2022 -
+**Fecha**:  31/10/2022 -
 **Horario**:  23:00hs -
 **Duración**:  0:15hs 
 
@@ -267,7 +267,7 @@ Existió compromiso del equipo y un acuerdo con el tiempo para completar todas l
 ***
 ## Sprint Daily 2 - Sprint 2 
 ### REGISTRO
-**Fecha**:  28/10/2022 -
+**Fecha**:  04/11/2022 -
 **Horario**:  23:00hs -
 **Duración**:  0:15hs 
 
@@ -278,7 +278,7 @@ Existió compromiso del equipo y un acuerdo con el tiempo para completar todas l
 ***
 ## Sprint Daily 3 - Sprint 2 
 ### REGISTRO
-**Fecha**:  04/11/2022 -
+**Fecha**:  07/11/2022 -
 **Horario**:  23:00hs -
 **Duración**:  0:15hs 
 
