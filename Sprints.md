@@ -25,7 +25,10 @@
   * Validar Navegabilidad - Links funcionales. Responsive
   * Aplicar BOOTSTRAP
 * Backend:
-  * Modelado de DB. DER, Modelo Relacional. Script para crear la Base de Datos.
+  * Modelado de DB. DER, Modelo Relacional.
+    * En primer lugar, crear el modelo conceptual (DER). Este modelo tiene por objeto identificar las entidades, atributos y relaciones entre ellas (cardinalidad). Pueden utilizar como herramienta https://app.diagrams.net/
+    * En segundo lugar, crear el modelo lógico (modelo relacional) a partir del DER creado previamente. Es decir, llevarlo a tablas. En este punto deben realizar también la normalización (mínimo 3ra forma normal). Pueden usar MySQL Workbench como gestor de base de datos y MySQL como motor de base de datos u los que hubieran trabajado en el cuatrimestre anterior.
+    * Finalmente, crear la base de datos, para presentar en el SPRINT 2. (si trabajan con MySQL Workbench se puede crear la base de datos a partir del modelo relacional y luego generar automáticamente el script de la base de datos. La extensión del script de la base de datos debe ser *.sql
   * Abstracción y Modularización en MVC.
   * Crear el Diagrama de Clases (modelo de objetos)
   * Construcción de las clases en Python
