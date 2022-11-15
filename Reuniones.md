@@ -343,5 +343,39 @@ Link **Proyecto AnalizAr**
 
 
 
+***
+## Sprint Retrospective - Sprint 1 
+### REGISTRO
+**Fecha**:  14/11/2022 -
+**Horario**:  21:00hs -
+**Duración**:  2:00hs
+
+Todos los integrantes del equipo estuvieron presentes en el evento mediante Google Meet.
+Teniendo en cuenta que se trata de la última retrospectiva que se realizará durante este año, no sólo se apuntó a evaluar las acciones llevadas adelante durante el sprint, sino también a encontrar las mejora a aplicar a partir del próximo año y en futuros proyectos. Entendiendo a esta instancia, como parte fundamental para enriquecer el know how de Dev Full Solutions.
+
+
+Se seleccionaron conjuntamente los acuerdos de trabajo para cumplir durante la ceremonia.
+Se analizaron las tareas llevadas a la práctica y su manera de abordarlas. Sobre todo, poniendo como eje central el desenvolvimiento del equipo y la colaboración entre sus integrantes.
+
+**TEMAS DESARROLLADOS**
+
+* El modo de solucionar impedimentos de manera grupal.
+* Cuáles fueron las dificultades tanto técnicas como comunicacionales y de qué modo optimizar el trabajo frente a eventos similares.
+* Se realizó una puesta en común sobre las experiencias que se sumaron tanto a nivel profesional como personal.
+
+
+Para darle inicio al evento, como suele suceder, el SM definió el escenario y le comunicó al resto del team el timebox disponible para cada instancia. 
+Se optó por una dinámica icebreaker para trabajar la identidad del equipo. Para ello, se propuso generar una historia de fantasía que reflejara lo sucedido durante el proyecto y a su vez, las sensaciones experimentadas.
+Así, se procedió a crear la historia invitando a cada integrante a sumar una frase, las cuales, se irían concatenando y conformarían la identidad del equipo de trabajo. Iniciando por la expresión "Había una vez"... se les explicó que este puntapié inicial podría derivar en un relato cómico, drámatico, de suspenso y hasta de terror.
+
+Superada la instancia anterior, se hizo una rueda de respuestas rápidas. Se utilizó un esquema que se denominó "complacido y sorprendido". En este caso, cada participante elegía a un compañero y señalaba qué lo sorprendió de su trabajo y qué lo complació.  Quien recibía la valoración, debía continuar con el siguiente compañero. Así, hasta completar el grupo.
+Posteriormente, se hizo un  análisis conciso en relación al estado de ánimo del equipo. 
+
+
+Tras una puesta en común, como resultado se logró:
+
+* Inspeccionar las tareas realizadas y el modo de optimizarlas.
+* Identificar las prácticas colaborativas que ofrecieron mejor resultado y de qué modo mejorarlas.
+* Proponer diversas soluciones a las problemáticas que más dificultades generaron en el trabajo grupal.
 
 
