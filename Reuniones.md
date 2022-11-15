@@ -323,18 +323,18 @@ Existió compromiso del equipo y un acuerdo con el tiempo para completar todas l
 **Duración**:  2:00hs 
 
 Como en cada Review, se esperaba por la entrega de un incremento de desarrollo probado y funcional.
-Sin embargo, esta reunión fue  mucho más allá de una simple demostración del producto.
-En este caso, se debía cumplimentar como presentación final del proyecto la realización de un video demo del producto  de todo lo realizado por el equipo de desarrollo. El mismo, constaría de una duración máxima de no más de 10 minutos.
+Sin embargo, esta reunión fue  mucho más allá. En este caso, se debía cumplimentar como presentación final del proyecto la realización de un video demo del producto de todo lo realizado por el equipo de desarrollo. El mismo, constaría de una duración máxima de no más de 10 minutos.
 
-El Scrum Master tuvo por misión asegurar la realización del evento, respetar el tiempo previsto para el mismo y observar que este se desarrolle correctamente.
+El Scrum Master tuvo por misión asegurar la realización del evento, respetar el tiempo previsto para el mismo y observar que éste se desarrolle correctamente.
 
 El equipo Scrum tuvo como objetivo, la  presentación de lo que se hizo y, en relación a los problemas presentados, se expusieron posibles mejoras y soluciones. Cabe destacar, que el Scrum Master,  a su vez, se desempeñó como desarrollador.
 
 
 Se llevó a cabo una presentación de los resultados obtenidos por el equipo de trabajo donde se expuso:
-lo que funcionó;
-lo que no funcionó, el porqué y cómo se solucionaría;
-el estado general del avance del producto;
+
+* lo que funcionó;
+* lo que no funcionó, el porqué y cómo se solucionaría;
+* el estado general del avance del producto;
 Y, además, si se logró alcanzar el objetivo principal.
 
 Como instancia final, y tras terminar de definir la forma más efectiva de presentar el video solicitado, se procedió a planificar, evaluar y ejecutar la producción audiovisual de manera conjunta. Teniendo como resultado el siguiente demo del producto. 
