@@ -75,10 +75,11 @@
   * Creación de Sitio Institucional
 * Frontend:
   * Validar tipos de inputs
-  * Validar formularios
+  * Validar formularios****
   * Agregar interactividad a botones
 * Backend:
   * Crear el script de la base de datos a partir del Modelo relacional
   * Crear clases con Python a partir del diseño de clases
   * Crear un CRUD
 * Crear un video demo
+  * https://drive.google.com/file/d/1nOhP-C5TOgr5TWCkpKoYm76jY-N-bBJu/view?usp=share_link 
