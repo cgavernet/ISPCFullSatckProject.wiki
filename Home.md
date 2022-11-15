@@ -11,6 +11,7 @@ Brindamos soporte IT acompañando el proceso de cada cliente, porque sabemos lo 
 Nuestras oficinas están en Córdoba, pero con la internet… estamos en todo el mundo.
 
 * Espacio de trabajo en Trello: [Link](https://trello.com/b/m9VYFzyg/analizar)
+* Demo del producto: [link](https://drive.google.com/file/d/1nOhP-C5TOgr5TWCkpKoYm76jY-N-bBJu)
 
 ## SCRUM Team
 - Product Owner: Profesor ISPC
