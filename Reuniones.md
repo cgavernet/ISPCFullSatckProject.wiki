@@ -344,7 +344,7 @@ Link **Proyecto AnalizAr**
 
 
 ***
-## Sprint Retrospective - Sprint 1 
+## Sprint Retrospective - Sprint 2 
 ### REGISTRO
 **Fecha**:  14/11/2022 -
 **Horario**:  21:00hs -
