@@ -347,7 +347,7 @@ Link **Proyecto AnalizAr**
 ## Sprint Retrospective - Sprint 2 
 ### REGISTRO
 **Fecha**:  14/11/2022 -
-**Horario**:  21:00hs -
+**Horario**:  19:00hs -
 **Duración**:  2:00hs
 
 Todos los integrantes del equipo estuvieron presentes en el evento mediante Google Meet.
