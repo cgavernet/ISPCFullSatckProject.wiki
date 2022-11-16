@@ -378,4 +378,6 @@ Tras una puesta en común, como resultado se logró:
 * Identificar las prácticas colaborativas que ofrecieron mejor resultado y de qué modo mejorarlas.
 * Proponer diversas soluciones a las problemáticas que más dificultades generaron en el trabajo grupal.
 
-
+Por último, y para finalizar la reunión, el SM presentó una propuesta de mejora del producto a desarrollarse en la siguiente versión del mismo.
+Durante el proceso de testeo de las funcionalidades de la página "inicio" de la aplicación web, se detectó la necesidad de poder administrar los comentarios de los usuarios de AnalizAr, tanto por para de los mismos, como por parte del administrador de la aplicación.
+A título de avance, se diseñó el diagrama de CU de dicha sección y se programaron el controlador y el CRUD, utilizando el lenguaje Python. Quedando pendientes para el futuro desarrollo la página "Gestión de Comentarios", la adaptación del DER, del MR y de la DB.
