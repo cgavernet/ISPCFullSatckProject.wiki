@@ -82,4 +82,4 @@
   * Crear clases con Python a partir del diseño de clases
   * Crear un CRUD
 * Crear un video demo
-  * https://drive.google.com/file/d/1nOhP-C5TOgr5TWCkpKoYm76jY-N-bBJu/view?usp=share_link 
+  * https://drive.google.com/file/d/1-uhn6F2GMO3fmNsmDJfCjs5EI3EKXvnq/view?usp=sharing 
