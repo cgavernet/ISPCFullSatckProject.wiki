@@ -347,12 +347,12 @@ Link: [Proyecto AnalizAr](https://drive.google.com/file/d/1-uhn6F2GMO3fmNsmDJfCj
 ### REGISTRO
 **Fecha**:  14/11/2022
 **Horario**:  12:00hs
-**Duración**:  1:15hs 
+**Duración**:  0:15hs 
 
 ### TEMAS DESARROLLADOS
-- Evaluación de la propuesta de Carlos Gavernet, Daniel Pozzo y Diego Ponce de León sobre la idea de mejora en la funcionalidad de la sección "Comentarios de la página "Inicio".
+- Evaluación de la propuesta del equipo de desarrollo sobre la idea de mejora en la funcionalidad de la sección "Comentarios de la página "Inicio".
 
-Durante el proceso de testeo de la aplicación en general y revisión de la página "Inicio", última en ser optimizada, Carlos, Diego y Daniel detectaron la posibilidad de mejorar la funcionalidad de la sección "Comentarios", mejorando la del sistema en general. 
+Durante el proceso de testeo de la aplicación en general y revisión de la página "Inicio", última en ser optimizada, se detectó la posibilidad de mejorar la funcionalidad de la sección "Comentarios", mejorando la del sistema en general. 
 El SM presentó al equipo de desarrollo el tema sugiriendo desarrollar una parte del mismo en lo que resta del Sprint2 y planteando su finalización y puesta en producción a partir de la próxima versión del mismo.
 
 Se detectó la necesidad de poder administrar los comentarios de los usuarios de AnalizAr, tanto por parte de los mismos, como por parte del administrador de la aplicación.
