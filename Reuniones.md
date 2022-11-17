@@ -341,9 +341,27 @@ Como instancia final, y tras terminar de definir la forma más efectiva de prese
 
 Link: [Proyecto AnalizAr](https://drive.google.com/file/d/1-uhn6F2GMO3fmNsmDJfCjs5EI3EKXvnq/view?usp=sharing)
 
+***
+
+## Sprint Daily 6 - Sprint 2 
+### REGISTRO
+**Fecha**:  14/11/2022
+**Horario**:  12:00hs
+**Duración**:  1:15hs 
+
+### TEMAS DESARROLLADOS
+- Evaluación de la propuesta de Carlos Gavernet, Daniel Pozzo y Diego Ponce de León sobre la idea de mejora en la funcionalidad de la sección "Comentarios de la página "Inicio".
+
+Durante el proceso de testeo de la aplicación en general y revisión de la página "Inicio", última en ser optimizada, Carlos, Diego y Daniel detectaron la posibilidad de mejorar la funcionalidad de la sección "Comentarios", mejorando la del sistema en general. 
+El SM presentó al equipo de desarrollo el tema sugiriendo desarrollar una parte del mismo en lo que resta del Sprint2 y planteando su finalización y puesta en producción a partir de la próxima versión del mismo.
+
+Se detectó la necesidad de poder administrar los comentarios de los usuarios de AnalizAr, tanto por parte de los mismos, como por parte del administrador de la aplicación.
+
+Se diseñó el diagrama de CU de dicha sección y se programaron el controlador y el CRUD, utilizando el lenguaje Python. Quedando pendientes para la próxima versión el desarrollo la página "Gestión de Comentarios", la adaptación del DER, del MR y de la DB.
 
 
 ***
+
 ## Sprint Retrospective - Sprint 2 
 ### REGISTRO
 **Fecha**:  14/11/2022 -
@@ -378,6 +396,3 @@ Tras una puesta en común, como resultado se logró:
 * Identificar las prácticas colaborativas que ofrecieron mejor resultado y de qué modo mejorarlas.
 * Proponer diversas soluciones a las problemáticas que más dificultades generaron en el trabajo grupal.
 
-Por último, y para finalizar la reunión, el SM presentó una propuesta de mejora del producto a desarrollarse en la siguiente versión del mismo.
-Durante el proceso de testeo de las funcionalidades de la página "inicio" de la aplicación web, se detectó la necesidad de poder administrar los comentarios de los usuarios de AnalizAr, tanto por para de los mismos, como por parte del administrador de la aplicación.
-A título de avance, se diseñó el diagrama de CU de dicha sección y se programaron el controlador y el CRUD, utilizando el lenguaje Python. Quedando pendientes para el futuro desarrollo la página "Gestión de Comentarios", la adaptación del DER, del MR y de la DB.
