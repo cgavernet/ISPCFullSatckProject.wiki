@@ -31,8 +31,6 @@ Nuestras oficinas están en Córdoba, pero con la internet… estamos en todo el
 ### AnalizAr
 Sistema para analizar el consumo eléctrico domiciliario o de locales comerciales, permitiéndole conocer al usuario de forma fácil y gráfica los consumos que se generan durante el día.
 
-
-
 ### Proyecto AnalizAr
 El presente proyecto se llevará adelante para la empresa Save Energy, la cual contrató nuestros servicios para desarrollar su producto AnalizAr, se trata de un analizador de consumo eléctrico.
 Cabe destacar, que el producto será de utilidad tanto para uso domiciliario, como para comercios pequeños. Evaluando la posibilidad de proyectar su utilización a grandes comercios e industrias.
