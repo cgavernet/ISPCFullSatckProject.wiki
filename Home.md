@@ -65,7 +65,7 @@ En caso de que el usuario ya tenga usuario registrado, accederá directamente a 
 ## Actualizacion 2023
 ### Analizar e-commerce
 En esta nueva actualización del sistema se agrega la funcionalidad de e-commerce dentro de la plataforma Analizar, dicho modulo permitirá a los usuarios adquirir nuestros productos y servicios directamente dentro de la plataforma.
-
+[Anazliar e-commerce 2023](https://github.com/cgavernet/ISPCFullSatckProject/wiki/Analizar-e-commerce---2023)
 
 
 
