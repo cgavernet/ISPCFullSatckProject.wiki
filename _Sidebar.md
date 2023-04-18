@@ -1,5 +1,5 @@
 * [Home](https://github.com/cgavernet/ISPCFullSatckProject/wiki)
-* [Analizar e-commerce 2023](https://github.com/cgavernet/ISPCFullSatckProject/wiki/Analizar-E-commerce---2023)
+* [Analizar e-commerce 2023](https://github.com/cgavernet/ISPCFullSatckProject/wiki/Analizar-e-commerce---2023)
 * [Sprints-2022](https://github.com/cgavernet/ISPCFullSatckProject/wiki/Sprints---2022)
 * [Sprints-2023](https://github.com/cgavernet/ISPCFullSatckProject/wiki/Sprints-2023)
 * [Reuniones-2022](https://github.com/cgavernet/ISPCFullSatckProject/wiki/Reuniones---2022)
