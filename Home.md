@@ -14,16 +14,18 @@ Nuestras oficinas están en Córdoba, pero con la internet… estamos en todo el
 * Demo del producto: [link](https://drive.google.com/file/d/1-uhn6F2GMO3fmNsmDJfCjs5EI3EKXvnq/view?usp=sharing)
 
 ## SCRUM Team
-- Product Owner: Profesor ISPC
-- Scrum Master: Carlos Antonio Gavernet
+- Product Owner: ISPC
+- Scrum Master: 
+> - Carlos Antonio Gavernet
 - Dev Team:
-  - Samuel Gatica
-  - Francisco Giachero
-  - María Julia Martins
-  - Carlos Daniel Pozzo
-  - Diego Alejandro Ponce de Leon
-  - Milagros Wolowiez
-  - Noemí Zalazar
+> - Samuel Gatica
+> - Carlos Antonio Gavernet
+> - Francisco Giachero
+> - María Julia Martins
+> - Carlos Daniel Pozzo
+> - Diego Alejandro Ponce de Leon
+> - Milagros Wolowiez
+> - Noemí Zalazar
 
 ## Nuestro Producto 
 ### AnalizAr
@@ -62,8 +64,9 @@ El cliente accederá a la página principal de Analizar, para dar el alta como u
 El usuario podrá acceder desde esa pantalla principal para ver el  histórico de consumos. Una pantalla que le mostrará un gráfico de las últimas 24 horas con el consumo eléctrico y datos de consumos de meses anteriores. Además,  podrá acceder a su cuenta donde tendrá la posibilidad actualizar o modificar datos propios (Email, password, DNI, Nombre completo, dirección, celular, teléfono fijo, número de medidor eléctrico), también se proyecta que pueda ir a la página de alertas, donde allí logre configurar alertas según el consumo medido, por ejemplo, si el consumo es mayor a 3Kw/h que se le envíe una notificación por email avisando de este caso.
 En caso de que el usuario ya tenga usuario registrado, accederá directamente a la pantalla de login para ingresar al sistema.
 
-
-
+## Actualizacion 2023
+### Analizar e-commerce
+En esta nueva actualización del sistema se agrega la funcionalidad de e-commerce dentro de la plataforma Analizar, dicho modulo permitirá a los usuarios adquirir nuestros productos y servicios directamente dentro de la plataforma.
 
 
 
