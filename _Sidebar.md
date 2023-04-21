@@ -1,3 +1,4 @@
+* [Reseña estado actual Analizar](https://github.com/cgavernet/ISPCFullSatckProject/wiki/Rese%C3%B1a-del-estado-actual)
 * [Home](https://github.com/cgavernet/ISPCFullSatckProject/wiki)
 * [Analizar e-commerce 2023](https://github.com/cgavernet/ISPCFullSatckProject/wiki/Analizar-e-commerce---2023)
 * [Sprints-2022](https://github.com/cgavernet/ISPCFullSatckProject/wiki/Sprints---2022)
