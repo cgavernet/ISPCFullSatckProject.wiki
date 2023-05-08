@@ -16,7 +16,7 @@ Nuestras oficinas están en Córdoba, pero con la internet… estamos en todo el
 ## SCRUM Team
 - Product Owner: ISPC
 - Scrum Master: 
-> - Carlos Antonio Gavernet
+> - Francisco Giachero
 - Dev Team:
 > - Samuel Gatica
 > - Carlos Antonio Gavernet
