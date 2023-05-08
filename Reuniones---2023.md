@@ -4,3 +4,158 @@ Se implementarán dichas meetings, adecuándolas a los tiempos y medios de los c
 
 Cabe destacar, que, habiendo evaluado el timebox de las reuniones, así como su contenido y complejidad, se ha resuelto implementar WhatsApp para la realización de cada daily (lunes, miércoles y viernes, de 15 minutos de duración) y Google Meet para llevar adelante los procesos de Sprint Planning, Sprint Review, Refinement y Sprint Retrospective.
 A continuación, se brinda el detalle de la totalidad de las reuniones realizadas.
+
+## Sprint Planning 0 
+### REGISTRO
+**Fecha**:  20/04/2023 -
+**Horario**:  22:00hs -
+**Duración**:  1:45hs
+
+### TEMAS DESARROLLADOS
+- Organización de forma de trabajo
+- Definición de requerimientos ecommerce
+- Realizar desarrollo de las historias de usuarios en Trello
+- Debate sobre nuestro si estan correctas las nuevas US
+- Aspectos referidos a Frontend y Base de Datos
+- Versiones de las distintas tecnologías que usaremos para el desarrollo de la app
+
+***
+## Sprint Daily 1 - Sprint 0 
+### REGISTRO
+**Fecha**:  21/04/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Planteamiento de posibles US
+- Reorganización en Trello
+- Planteamiento de posibles integración del ecommerce al desarrollo actual
+
+***
+## Sprint Daily 2 - Sprint 0 
+### REGISTRO
+**Fecha**:  22/04/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Definición de si estan bien las US planteadas
+- Planteamiento de como puede ser el backend y frontend de los nuevos requerimientos
+- Definición de versiones de tecnologías que usaremos
+
+***
+## Sprint Daily 3 - Sprint 0 
+### REGISTRO
+**Fecha**:  23/04/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Establecemos como prioridad completar el documento IEEE 830
+- Definición de mapa de sitio para aplicación la reestructuración de la app en Angular
+
+***
+## Sprint Review 0 
+### REGISTRO
+**Fecha**:  25/04/2023 -
+**Horario**:  22:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- 
+
+***
+## Sprint Retrospective 0 
+### REGISTRO
+**Fecha**:  25/04/2023 -
+**Horario**:  23:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- 
+
+***
+
+## Sprint Planning 1 
+### REGISTRO
+**Fecha**:  27/04/2023 -
+**Horario**:  21:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- Definición de los roles definitivos de los miembros del equipo
+- Elección de 2do SM
+- Exposición del modelo en Figma del e-commerce propuesto
+- Esquema de trabajo en GitHub
+- Propuesta de modalidad de trabajo para los temas a desarrollar
+- Asignación de tareas
+
+
+ ### Definición de los roles del proyecto
+- Scrum Master: Giachero, Francisco
+- PO: Córsico, Ivana
+- Equipo de desarrollo: 
+  Gatica, Samuel. 
+  Gavernet, Carlos Antonio. 
+  Martins, María Julia. 
+  Ponce de León, Diego Alejandro. 
+  Pozzo, Carlos Daniel. 
+  Wolowiez, Milagros. 
+  Zalazar, Noemí.
+  
+
+
+### Elección de 2do SM
+Definimos el siguiente orden: Francisco, Dan, Julia y Samuel. La idea es cumplir con la rotación de funciones de SCRUM solicitada por los profesores con la asistencia de Carlos Gavernet de ser necesario.
+### Exposición del modelo en Figma del e-commerce propuesto
+Home -> E-commerce -> Registración -> Carrito -> Validación y/o Registración al procesar la transacción.
+### Esquema de trabajo en GitHub
+Main -> Developer -> Features.
+### Propuesta de modalidad de trabajo para los temas a desarrollar
+Trabajar en parejas los desarrollos nuevos
+Preparar tutoriales sobre necesidades del grupo.
+### Asignación de tareas
+Backend -> Carlos Gavernet
+Vistas- > Se va a subir el detalle a Slack para que cada uno se vaya sumando a los desarrollos que deseen trabajar.
+Layout -> Desarrollado por Francisco
+ 
+
+***
+## Sprint Daily 1 - Sprint 1 
+### REGISTRO
+**Fecha**:  02/05/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Creación de archivos base a partir de los cuales se comenzaron a desarrollar las diferentes vistas(layouts)
+- Creación de estructura básica del proyecto en Angular
+- Creación de DER y su respectivo modelo lógico (Modelo Relacional)
+
+***
+## Sprint Daily 2 - Sprint 1 
+### REGISTRO
+**Fecha**:  05/05/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Creación de vistas(home, carrito, productos, suscripciones, entre otras)
+- Creación de menú de aplicación y sidebar de clientes logueados
+- Creación de Diagrama de Clases
+
+***
+## Sprint Daily 3 - Sprint 1 
+### REGISTRO
+**Fecha**:  06/05/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Arreglo de bugs visuales en el menú
+- Testing previsualización de cada vista
+- Revisión de fuentes y colores en todas las pantallas
+- Unificación de estructura con links funcionales
+
+***
+
