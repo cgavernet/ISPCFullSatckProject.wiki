@@ -52,7 +52,7 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 
 ### TEMAS DESARROLLADOS
 - Establecemos como prioridad completar el documento IEEE 830
-- Definición de mapa de sitio para aplicación la reestructuración de la app en Angular
+- Definición de mapa de sitio para la reestructuración de la app en Angular
 
 ***
 ## Sprint Review 0 
@@ -62,7 +62,8 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 **Duración**:  1:00hs
 
 ### TEMAS DESARROLLADOS
-- 
+- Revisión si los puntos anteriores fueron superados o si requieren una mejora
+- Posibles mejoras que se puedan aplicar para el siguiente sprint
 
 ***
 ## Sprint Retrospective 0 
@@ -72,7 +73,7 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 **Duración**:  1:00hs
 
 ### TEMAS DESARROLLADOS
-- 
+- Se revisaron los puntos débiles y de mejoras que debemos aplicar para el siguiente sprint
 
 ***
 
@@ -159,3 +160,40 @@ Layout -> Desarrollado por Francisco
 
 ***
 
+## Sprint Review 1 
+### REGISTRO
+**Fecha**:  08/05/2023 -
+**Horario**:  22:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- Revisión de puntos de mejora en las distintas vistas de la app
+- Revisión general de la wiki y tablero Kanban para pulir detalles
+
+***
+## Sprint Retrospective 1 
+### REGISTRO
+**Fecha**:  09/05/2023 -
+**Horario**:  14:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- Se definió que en primera instancias se mejore la redacción de la wiki y información  antes de comenzar con el siguiente sprint, ya que no estaba correctamente completada
+
+***
+
+## Sprint Planning 2 
+### REGISTRO
+**Fecha**:  09/05/2023 -
+**Horario**:  21:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- Revisión de los puntos solicitados para el cierre del Sprint 2
+- Revisión de puntos que ya habíamos aplicado en el sprint 1, que corresponden al 2, como formularios reactivos y demás
+- Creación de una Api para pruebas del frontend
+- Maquetación de lo que seria el backend en Django
+- Implementar mejoras en las distintas vistas y comunicación con la Api
+- Asignación de tareas
+
+***
