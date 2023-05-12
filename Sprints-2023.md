@@ -51,3 +51,23 @@ Tener en cuenta:
 * “FEATURE” son las branchs en las que se trabaja la mayor parte del tiempo. Cuando no se utilizan más se borran.
 * “DEVELOP" es la branch donde se mantiene la versión de desarrollo más estable y reciente. La que es candidata para pasar a ser la principal (MAIN).
 * La branch “MAIN” o “MASTER” es la que suele usarse para mantener las versiones estables (productivas) de nuestros proyectos. Listas para salir a producción.
+
+## SPRINT 2
+Fecha Inicio = 08/05/2023 -  Fecha de Fin = 21/05/2023
+
+### Tareas:
+**Frontend**
+
+El goal de este sprint es construir un frontend dinámico. Por ello, se requiere crear servicios que provean los datos a los componentes. Para lograrlo, los servicios deben  consumir una API Rest de prueba (Ej. https://www.npmjs.com/package/json-server).
+
+Se requiere:
+
+* Crear servicios que consuman un API Rest de prueba. Para realizar las peticiones http, utilizar el servicio de HttpClient. 
+* Inyectar a los componentes los correspondientes servicios a fin de que los componentes puedan acceder a los datos y mostrarlos en pantalla. Incluye enlace de datos (Data binding).
+* Incorporar la programación reactiva (asincrónica) mediante observables para la comunicación entre servicios y componentes.
+
+**Backend**
+
+ * Establecer el modelo de base de datos del primer sprint en Django usando clases.
+ * Establecer el sistema de usuarios en Django-Admin (registro, login y roles)
+ * Crear un ABM de productos/servicios utilizando el panel de control de Django.
