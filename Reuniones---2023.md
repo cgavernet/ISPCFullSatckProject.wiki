@@ -197,3 +197,41 @@ Layout -> Desarrollado por Francisco
 - Asignación de tareas
 
 ***
+***
+## Sprint Daily 1 - Sprint 2 
+### REGISTRO
+**Fecha**:  10/05/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Reacondicionamiento de los puntos faltantes del sprint anterior o falencias que se encontraron
+- Creación de estructura básica del proyecto en Django para el backend
+- Creación de la API con datos ficticios para luego implementarla en las distintas vistas
+
+***
+## Sprint Daily 2 - Sprint 2 
+### REGISTRO
+**Fecha**:  13/05/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Conexión de la vista login con la API y mejoramiento en la validación del formulario
+- Creación del modelo de base de datos del primer Sprint en Django usando clases
+- Creación del ABM para productos/servicios utilizando el panel de control de Django Admin
+
+***
+## Sprint Daily 3 - Sprint 2 
+### REGISTRO
+**Fecha**:  19/05/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Conexión de vista alertas con la API
+- Conexión de Dashboard cliente con la API
+- Pruebas sobre vista alertas y Dashboard cliente
+- Conexión de vista productos y suscripciones con la API
+
+***
