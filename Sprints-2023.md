@@ -78,7 +78,7 @@ Fecha Inicio = 21/05/2023 -  Fecha de Fin = 04/06/2023
 ### Tareas:
 **Frontend:**
 
-    Incorporar formularios reactivos de Registro y Login para la autenticación y formularios para la manipulación (Alta) de servicios/productos/suscripción, según el caso con sus respectivas validaciones. 
+Incorporar formularios reactivos de Registro y Login para la autenticación y formularios para la manipulación (Alta) de servicios/productos/suscripción, según el caso con sus respectivas validaciones. 
 
 Diseño de los formularios:
 * Deberán estar conformados por input types acorde al dato que se va a ingresar (https://developer.mozilla.org/es/docs/Web/HTML/Element/input)
@@ -96,13 +96,13 @@ Diseño de los formularios:
 
 Definición de la Api Rest y los endpoints necesarios para las funcionalidades de:
 
-    * Registro de usuarios.
-    * Login de usuarios.
-    * Registro / Alta de al menos 3 productos/servicios/suscripción ( solo desde el rol Administrador, mediante su panel de control).
-    * Tablero de control (Gestión) o Dashboard con módulos planteados en la maquetación del FrontEnd según proyecto: 
-        * El rol ADMIN pueda ver la lista de usuarios registrados y el listado de los productos/servicios/suscripción según corresponda.
-        * El rol USUARIO registrado solo que pueda ver su Dashboard para editar su perfil.
-    *Los datos serán consumidos desde la Base de datos MySQL.*
+* Registro de usuarios.
+* Login de usuarios.
+* Registro / Alta de al menos 3 productos/servicios/suscripción ( solo desde el rol Administrador, mediante su panel de control).
+* Tablero de control (Gestión) o Dashboard con módulos planteados en la maquetación del FrontEnd según proyecto: 
+* El rol ADMIN pueda ver la lista de usuarios registrados y el listado de los productos/servicios/suscripción según corresponda.
+* El rol USUARIO registrado solo que pueda ver su Dashboard para editar su perfil.
+*Los datos serán consumidos desde la Base de datos MySQL.*
 
 *OPCIONAL: Token validación del login con JWT.*
 
