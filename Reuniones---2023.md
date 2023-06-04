@@ -235,3 +235,78 @@ Layout -> Desarrollado por Francisco
 - Conexión de vista productos y suscripciones con la API
 
 ***
+***
+
+## Sprint Review 2 
+### REGISTRO
+**Fecha**:  22/05/2023 -
+**Horario**:  22:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- Revisión de puntos de mejora en las distintas vistas de la app
+- Revisión general de la wiki y tablero Kanban para pulir detalles
+
+***
+## Sprint Retrospective 2 
+### REGISTRO
+**Fecha**:  23/05/2023 -
+**Horario**:  14:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- Se reviso el funcionamiento de la app en busca de posibles bugs
+- Se debatieron posibles mejoras visuales en algunas vistas puntuales
+
+***
+
+## Sprint Planning 3 
+### REGISTRO
+**Fecha**:  24/05/2023 -
+**Horario**:  21:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- Revisión de los puntos solicitados para el cierre del Sprint 3
+- Búsqueda de ejemplos para la conexión de la api con el frontend
+- Implementar mejoras en las distintas vistas y comunicación con la Api
+- Asignación de tareas
+
+***
+***
+## Sprint Daily 1 - Sprint 3 
+### REGISTRO
+**Fecha**:  26/05/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Reacondicionamiento de los puntos faltantes del sprint anterior o falencias que se encontraron
+- Creación de datos ficticios a través del Django Admin para luego utilizar los mismos en las distintas vistas
+
+***
+## Sprint Daily 2 - Sprint 3 
+### REGISTRO
+**Fecha**:  30/05/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Conexión de la vista login con la API Django
+- Creación de un rol administrador para mostrar distintas funcionalidades en base al tipo de usuario
+- Conexión de la vista registro con la Api Django
+
+***
+## Sprint Daily 3 - Sprint 3 
+### REGISTRO
+**Fecha**:  02/06/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Conexión de vista alertas con la API Django
+- Conexión de Dashboard cliente con la API Django
+- Pruebas sobre vista alertas y Dashboard cliente
+- Conexión de vista productos y suscripciones con la API Django
+
+***
