@@ -112,10 +112,10 @@ Subir al repo grupal en GitHub, mediante comandos GIT desde el local, pueden cre
 
 En GitHub, mediante la sección WIKI deben reflejar los avances individuales y de equipo en relación a Scrum (Ceremonias, roles, historias de usuarios, etc). Actualizar IEEE830.
 
-     * “FEATURE” son las branchs en las que se trabaja la mayor parte del tiempo. Cuando no se utilizan más se borran.
-     * “DEVELOP" es la branch donde se mantiene la versión de desarrollo más estable y reciente. La que es candidata para pasar a ser la principal (MAIN).
-    * La branch “MAIN” o “MASTER” es la que suele usarse para mantener las versiones estables (productivas) de nuestros proyectos. Listas para salir a producción. Se supone que en cada cierre de Sprint, queda lo solicitado en esa condición, por lo que:
-        Para el cierre de cada SPRINT si deberá realizarse un MERGE a la rama MAIN/MASTER como constancia que está completo dicho Sprint para la Review (en producción)***
+* “FEATURE” son las branchs en las que se trabaja la mayor parte del tiempo. Cuando no se utilizan más se borran.
+* “DEVELOP" es la branch donde se mantiene la versión de desarrollo más estable y reciente. La que es candidata para pasar a ser la principal (MAIN).
+* La branch “MAIN” o “MASTER” es la que suele usarse para mantener las versiones estables (productivas) de nuestros proyectos. Listas para salir a producción. Se supone que en cada cierre de Sprint, queda lo solicitado en esa condición, por lo que:
+Para el cierre de cada SPRINT si deberá realizarse un MERGE a la rama MAIN/MASTER como constancia que está completo dicho Sprint para la Review (en producción)***
 
 Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyectos de desarrollo de software.
 
