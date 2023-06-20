@@ -1,7 +1,8 @@
 #Nueva version del proyecto Analizar con e-commerce
 
 ### **Objetivo principal**
-Desarrollar e implementar un sitio de comercio electrónico (e-commerce) para nuestro proyecto AnalizAr cuyo objetivo principal es que los usuarios puedan adquirir nuestros productos y abonos o packs de servicios, para gestionar sus consumos eléctricos domiciliarios y/o comerciales/industriales.
+Desarrollar e implementar una aplicación web de página única (SPA) para nuestro proyecto AnalizAr, incorporando a la misma la funcionalidad de e-commerce,  cuyo objetivo principal es que los usuarios puedan adquirir nuestros productos y abonos o packs de servicios, para gestionar sus consumos eléctricos domiciliarios y/o comerciales/industriales.
+Para ello implementaremos su desarrollo con la siguiente arquitectura: Angular, Django, API Rest Framework, MySQL, JSON Server y POO con Python. 
 
 ### **Fundamentos**
 La inclusión del e-commerce en nuestra aplicación AnalizAr permitirá a los usuarios acceder a una serie de funcionalidades que complementan la experiencia de uso de la aplicación. Entre ellas se encuentran los abonos o packs, que se dividen en tres categorías:
