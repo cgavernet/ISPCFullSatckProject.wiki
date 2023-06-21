@@ -76,6 +76,7 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
 - Se revisaron los puntos débiles y de mejoras que debemos aplicar para el siguiente sprint
 
 ***
+***
 
 ## Sprint Planning 1 
 ### REGISTRO
@@ -105,7 +106,6 @@ A continuación, se brinda el detalle de la totalidad de las reuniones realizada
   Zalazar, Noemí.
   
 
-
 ### Elección de 2do SM
 Definimos el siguiente orden: Francisco, Dan, Julia y Samuel. La idea es cumplir con la rotación de funciones de SCRUM solicitada por los profesores con la asistencia de Carlos Gavernet de ser necesario.
 ### Exposición del modelo en Figma del e-commerce propuesto
@@ -120,7 +120,6 @@ Backend -> Carlos Gavernet
 Vistas- > Se va a subir el detalle a Slack para que cada uno se vaya sumando a los desarrollos que deseen trabajar.
 Layout -> Desarrollado por Francisco
  
-
 ***
 ## Sprint Daily 1 - Sprint 1 
 ### REGISTRO
@@ -159,7 +158,6 @@ Layout -> Desarrollado por Francisco
 - Unificación de estructura con links funcionales
 
 ***
-
 ## Sprint Review 1 
 ### REGISTRO
 **Fecha**:  08/05/2023 -
@@ -181,7 +179,7 @@ Layout -> Desarrollado por Francisco
 - Se definió que en primera instancias se mejore la redacción de la wiki y información  antes de comenzar con el siguiente sprint, ya que no estaba correctamente completada
 
 ***
-
+***
 ## Sprint Planning 2 
 ### REGISTRO
 **Fecha**:  09/05/2023 -
@@ -196,7 +194,6 @@ Layout -> Desarrollado por Francisco
 - Implementar mejoras en las distintas vistas y comunicación con la Api
 - Asignación de tareas
 
-***
 ***
 ## Sprint Daily 1 - Sprint 2 
 ### REGISTRO
@@ -235,8 +232,6 @@ Layout -> Desarrollado por Francisco
 - Conexión de vista productos y suscripciones con la API
 
 ***
-***
-
 ## Sprint Review 2 
 ### REGISTRO
 **Fecha**:  22/05/2023 -
@@ -259,7 +254,7 @@ Layout -> Desarrollado por Francisco
 - Se debatieron posibles mejoras visuales en algunas vistas puntuales
 
 ***
-
+***
 ## Sprint Planning 3 
 ### REGISTRO
 **Fecha**:  24/05/2023 -
@@ -272,7 +267,6 @@ Layout -> Desarrollado por Francisco
 - Implementar mejoras en las distintas vistas y comunicación con la Api
 - Asignación de tareas
 
-***
 ***
 ## Sprint Daily 1 - Sprint 3 
 ### REGISTRO
@@ -310,54 +304,54 @@ Layout -> Desarrollado por Francisco
 - Conexión de vista productos y suscripciones con la API Django
 
 ***
+***
 ## Sprint Planning 4 
 ### REGISTRO
-**Fecha**:  24/05/2023 -
+**Fecha**:  07/06/2023 -
 **Horario**:  21:00hs -
 **Duración**:  1:00hs
 
 ### TEMAS DESARROLLADOS
-- Revisión de los puntos solicitados para el cierre del Sprint 3
-- Búsqueda de ejemplos para la conexión de la api con el frontend
-- Implementar mejoras en las distintas vistas y comunicación con la Api
+- Revisión de los puntos solicitados para el cierre del Sprint 4
+- Planificar el desarrollo para completar el CRUD de Productos y Planes
+- Continuar con la implementación de mejoras en las distintas vistas ya desarrolladas
 - Asignación de tareas
 
 ***
-***
 ## Sprint Daily 1 - Sprint 4 
 ### REGISTRO
-**Fecha**:  26/05/2023 -
-**Horario**:  23:00hs -
+**Fecha**:  10/06/2023 -
+**Horario**:  15:00hs -
 **Duración**:  0:15hs 
 
 ### TEMAS DESARROLLADOS
-- Reacondicionamiento de los puntos faltantes del sprint anterior o falencias que se encontraron
-- Creación de datos ficticios a través del Django Admin para luego utilizar los mismos en las distintas vistas
+- Detalle de las mejoras desarrolladas en los componentes de Alertas y Dashboard Admin/Client
+- Presentación de la finalización del CRUD (Update y Delete) del componente productos
+- Asignación de pruebas de testeo para verificar el funcionamiento de las actualizaciones y detectar bugs para su resolución
 
 ***
 ## Sprint Daily 2 - Sprint 4 
 ### REGISTRO
-**Fecha**:  30/05/2023 -
+**Fecha**:  13/06/2023 -
 **Horario**:  23:00hs -
 **Duración**:  0:15hs 
 
 ### TEMAS DESARROLLADOS
-- Conexión de la vista login con la API Django
-- Creación de un rol administrador para mostrar distintas funcionalidades en base al tipo de usuario
-- Conexión de la vista registro con la Api Django
+- Revisión de las rúbricas enviadas por la profesora Ivana Rojas Córsico de los Sprints 0 y 1
+- Reasignación de tareas para abordar las observaciones recibidas y los desarrollos para la implementación de la simulación de pagos con la API de mercado Pago.
 
 ***
 ## Sprint Daily 3 - Sprint 4 
 ### REGISTRO
-**Fecha**:  02/06/2023 -
+**Fecha**:  15/06/2023 -
 **Horario**:  23:00hs -
 **Duración**:  0:15hs 
 
 ### TEMAS DESARROLLADOS
-- Conexión de vista alertas con la API Django
-- Conexión de Dashboard cliente con la API Django
-- Pruebas sobre vista alertas y Dashboard cliente
-- Conexión de vista productos y suscripciones con la API Django
+- Avances en el desarrollo del carrito y la pasarela de pagos
+- Asignación de tareas de testeos generales en las vistas de usuarios y administrador de la aplicación
+- Seguimiento de los avances para añadir el componente Planes a los desarrollos del proyecto y lograr el mejor MVP posible
+- División y asignación de los contenidos a abordar en la producción del video DEMO del proyecto
 
 ### Video DEMO de AnalizAr Ecommerce 2023
 - https://drive.google.com/file/d/1s8HSExWaSt7sT3cV9P-hHaa0Mbjasb11/view?usp=drive_link
