@@ -310,3 +310,57 @@ Layout -> Desarrollado por Francisco
 - Conexión de vista productos y suscripciones con la API Django
 
 ***
+## Sprint Planning 4 
+### REGISTRO
+**Fecha**:  24/05/2023 -
+**Horario**:  21:00hs -
+**Duración**:  1:00hs
+
+### TEMAS DESARROLLADOS
+- Revisión de los puntos solicitados para el cierre del Sprint 3
+- Búsqueda de ejemplos para la conexión de la api con el frontend
+- Implementar mejoras en las distintas vistas y comunicación con la Api
+- Asignación de tareas
+
+***
+***
+## Sprint Daily 1 - Sprint 4 
+### REGISTRO
+**Fecha**:  26/05/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Reacondicionamiento de los puntos faltantes del sprint anterior o falencias que se encontraron
+- Creación de datos ficticios a través del Django Admin para luego utilizar los mismos en las distintas vistas
+
+***
+## Sprint Daily 2 - Sprint 4 
+### REGISTRO
+**Fecha**:  30/05/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Conexión de la vista login con la API Django
+- Creación de un rol administrador para mostrar distintas funcionalidades en base al tipo de usuario
+- Conexión de la vista registro con la Api Django
+
+***
+## Sprint Daily 3 - Sprint 4 
+### REGISTRO
+**Fecha**:  02/06/2023 -
+**Horario**:  23:00hs -
+**Duración**:  0:15hs 
+
+### TEMAS DESARROLLADOS
+- Conexión de vista alertas con la API Django
+- Conexión de Dashboard cliente con la API Django
+- Pruebas sobre vista alertas y Dashboard cliente
+- Conexión de vista productos y suscripciones con la API Django
+
+### Video DEMO de AnalizAr Ecommerce 2023
+- https://drive.google.com/file/d/1s8HSExWaSt7sT3cV9P-hHaa0Mbjasb11/view?usp=drive_link
+(Integrantes: Francisco Giachero, Diego Ponce de León y Carlos Daniel Pozzo)
+
+***
